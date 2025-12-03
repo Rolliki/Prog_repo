@@ -1,0 +1,13 @@
+use strict;
+use warnings;
+
+print "Введите первое число: ";
+my $num1 = <STDIN>;
+chomp $num1;
+
+print "Введите второе число: ";
+my $num2 = <STDIN>;
+chomp $num2;
+
+my $sum = $num1 + $num2;
+print "Сумма: $sum\n";
